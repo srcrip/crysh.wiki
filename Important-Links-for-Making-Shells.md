@@ -9,3 +9,4 @@ These are some links that have helped me a lot. If you plan on contributing, I a
 * https://brennan.io/2015/01/16/write-a-shell-in-c/
 * https://www.gnu.org/software/libc/manual/html_node/Implementing-a-Shell.html (Very helpful!)
 * https://www.cs.cornell.edu/courses/cs414/2004su/homework/shell/shell.html
+* http://unix.superglobalmegacorp.com/Net2/newsrc/sys/wait.h.html
